@@ -49,7 +49,7 @@
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
-              <span>shawn@leepm.com</span>
+              <span>840729474@qq.com</span>
             </li>
             <li class="flex items-center gap-2 text-gray-400">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -64,11 +64,11 @@
 
       <div class="mt-12 pt-8 border-t border-gray-800 text-center text-gray-400">
         <p>© {{ new Date().getFullYear() }} {{ t('footer.copyright') }} {{ t('footer.allRightsReserved') }}</p>
-        <p class="mt-2 text-sm text-gray-500">{{ t('footer.designedBy') }}</p>
+        <!-- <p class="mt-2 text-sm text-gray-500">{{ t('footer.designedBy') }}</p> -->
         <div class="mt-3 flex flex-wrap justify-center gap-4 text-sm text-gray-500">
           <router-link to="/sitemap.xml" class="hover:text-primary-500 transition-colors">{{ t('footer.sitemap') }}</router-link>
-          <router-link to="/privacy" class="hover:text-primary-500 transition-colors">{{ t('footer.privacyPolicy') }}</router-link>
-          <router-link to="/terms" class="hover:text-primary-500 transition-colors">{{ t('footer.termsOfService') }}</router-link>
+          <!-- <router-link to="/privacy" class="hover:text-primary-500 transition-colors">{{ t('footer.privacyPolicy') }}</router-link> -->
+          <!-- <router-link to="/terms" class="hover:text-primary-500 transition-colors">{{ t('footer.termsOfService') }}</router-link> -->
           <a href="https://beian.miit.gov.cn/" target="_blank" class="hover:text-primary-500 transition-colors">{{ t('footer.icp') }}</a>
         </div>
       </div>

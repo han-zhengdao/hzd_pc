@@ -20,15 +20,17 @@ export default {
     quickLinks: 'Quick Links'
   },
   // Footer
+  // privacyPolicy: 'Privacy Policy',
+  // termsOfService: 'Terms of Service',
+  // designedBy: 'Designed by Xiaohua AI Team',
   footer: {
     copyright: 'Copyright',
     allRightsReserved: 'All Rights Reserved',
-    privacyPolicy: 'Privacy Policy',
-    termsOfService: 'Terms of Service',
-    description: 'Focusing on AI application development and new media content creation, dedicated to making technology closer to life',
+    
+    description: 'Focused on UI/UX design to make applications intuitive and user-friendly, dedicated to making people\'s lives easier and more convenient.',
     quickNav: 'Quick Navigation',
     location: 'Chongqing, China',
-    designedBy: 'Designed by Xiaohua AI Team',
+    
     sitemap: 'Sitemap',
     icp: 'Sichuan ICP No.15005232'
   },

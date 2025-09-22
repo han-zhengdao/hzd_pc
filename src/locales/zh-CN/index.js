@@ -20,17 +20,19 @@ export default {
     quickLinks: '快速导航'
   },
   // 页脚
+  // privacyPolicy: '隐私政策',
+  // termsOfService: '服务条款',
+  // designedBy: '由小华同学AI团队设计',
   footer: {
     copyright: '版权所有',
     allRightsReserved: '保留所有权利',
-    privacyPolicy: '隐私政策',
-    termsOfService: '服务条款',
-    description: '专注于AI应用开发与新媒体内容创作，致力于让科技更加贴近生活',
+    
+    description: '专注于UI/UX设计，让应用好用、易用，致力于让人们的生活更加轻松便捷。',
     quickNav: '快速导航',
-    location: '中国，重庆',
-    designedBy: '由小华同学AI团队设计',
+    location: '中国 · 深圳',
+    
     sitemap: '网站地图',
-    icp: '蜀ICP备15005232号'
+    icp: '粤ICP备2025465108号'
   },
   // 首页
   home: {
@@ -38,7 +40,7 @@ export default {
       title: '探索AI的无限可能',
       subtitle: '打造智能化未来',
       description: '小华同学AI为您提供智能助手和AI技术解决方案，帮助您的业务实现数字化转型。',
-      techBadge: '人工智能技术开发与创新',
+      techBadge: 'AI赋能UE设计',
       detailedDesc: '整合前沿AI技术与实际应用场景，提供定制化解决方案，让数据驱动决策，让创新创造价值。',
       exploreBtnText: '探索产品',
       projectsBtnText: '开源项目'

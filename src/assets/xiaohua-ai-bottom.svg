@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258" height="104" viewBox="0 0 258 104">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 50px;
+        filter: url(#filter);
+        font-weight: 700;
+      }
+
+      .cls-1, .cls-3 {
+        text-anchor: middle;
+        font-family: Arial;
+      }
+
+      .cls-2, .cls-4 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        filter: url(#filter-2);
+      }
+
+      .cls-3 {
+        font-size: 20px;
+        text-transform: uppercase;
+      }
+
+      .cls-3, .cls-4 {
+        fill: #fff;
+      }
+    </style>
+    <filter id="filter" x="205" y="22" width="45" height="37" filterUnits="userSpaceOnUse">
+      <feImage preserveAspectRatio="none" x="205" y="22" width="45" height="37" result="image" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iNDUiIGhlaWdodD0iMzciIHZpZXdCb3g9IjAgMCA0NSAzNyI+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbDogdXJsKCNsaW5lYXItZ3JhZGllbnQpOwogICAgICB9CiAgICA8L3N0eWxlPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJsaW5lYXItZ3JhZGllbnQiIHgxPSIzNi40NDEiIHkxPSIzNyIgeDI9IjguNTU5IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iLTAuMDA1IiBzdG9wLWNvbG9yPSIjZjc3MmQxIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMS4wMDUiIHN0b3AtY29sb3I9IiNjODcyZjIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IGNsYXNzPSJjbHMtMSIgd2lkdGg9IjQ1IiBoZWlnaHQ9IjM3Ii8+Cjwvc3ZnPgo="/>
+      <feComposite result="composite" operator="in" in2="SourceGraphic"/>
+      <feBlend result="blend" in2="SourceGraphic"/>
+    </filter>
+    <filter id="filter-2" x="205.844" y="63.188" width="45.312" height="4.625" filterUnits="userSpaceOnUse">
+      <feImage preserveAspectRatio="none" x="205.844" y="63.1875" width="45.312" height="4.625" result="image" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iNDUuMzEyIiBoZWlnaHQ9IjQuNjI1IiB2aWV3Qm94PSIwIDAgNDUuMzEyIDQuNjI1Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiB1cmwoI2xpbmVhci1ncmFkaWVudCk7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudCIgeDE9IjIyLjY1NiIgeTE9IjQuNjI1IiB4Mj0iMjIuNjU2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iLTAuMDA1IiBzdG9wLWNvbG9yPSIjZjc3MmQxIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMS4wMDUiIHN0b3AtY29sb3I9IiNjODcyZjIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IGNsYXNzPSJjbHMtMSIgd2lkdGg9IjQ1LjMxMiIgaGVpZ2h0PSI0LjYyNSIvPgo8L3N2Zz4K"/>
+      <feComposite result="composite" operator="in" in2="SourceGraphic"/>
+      <feBlend result="blend" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+  <text id="UI" class="cls-1" x="227.484" y="58.086"><tspan x="227.484">UI</tspan></text>
+  <path id="矩形_1" data-name="矩形 1" class="cls-2" d="M208.147,63.187h40.706a2.313,2.313,0,1,1,0,4.626H208.147A2.313,2.313,0,1,1,208.147,63.187Z"/>
+  <text id="End-to-End_Designer" data-name="End-to-End Designer" class="cls-3" x="128.995" y="91.627"><tspan x="128.995">End-to-End Designer</tspan></text>
+  <path id="小韩同学" class="cls-4" d="M25.367,55.715a1.086,1.086,0,0,1-1.3,1.152H20.327v5.808h5.424q6.768,0,6.768-5.472V20.1H25.367V55.715ZM10.919,51.731q-0.1,2.5-1.3,2.5h-1.3V60.8h3.552a5.29,5.29,0,0,0,3.936-1.68,6.988,6.988,0,0,0,1.68-4.656l1.68-32.112H12.263Zm29.664,3.6q0.623,4.9,4.848,4.9h5.424V54.419h-1.3a1.711,1.711,0,0,1-1.68-1.68L45.623,22.355h-7.3Zm30.432-32.4V19.907H64.823v3.024h-7.1v5.424h7.1v2.592H58.439V49.523h6.192v3.024h-7.3v5.424h7.3v5.04h6.384v-5.04h7.68V52.547h-7.68V49.523h2.064q4.511,0,4.512-3.744V30.947H71.015V28.355h7.3V22.931h-7.3ZM64.247,44.483V42.419h7.344v0.912q0,1.152-1.536,1.152H64.247Zm0-8.64h7.344v2.064H64.247V35.843Zm26.64-11.808V19.907H84.695v4.128H79.463v5.616h5.232v3.36H80.183v5.664h4.512v3.744h-5.04v5.616h5.04V63.011h6.192V48.035h3.36v7.1a1.086,1.086,0,0,1-1.3,1.152H92.375v5.04h2.64q5.231,0,5.232-4.464V42.419h-9.36V38.675h8.832V33.011H90.887v-3.36h9.36V24.035h-9.36ZM107.639,20.1V62.675h6.768V25.907h27.552V54.419q0,2.784-1.3,2.784h-1.536v5.808h3.984a5.044,5.044,0,0,0,3.936-1.536,6.245,6.245,0,0,0,1.68-4.464V20.1H107.639Zm8.64,8.832v5.808H139.9V28.931H116.279Zm1.1,29.424h16.9q4.511,0,4.512-4.7V37.715H117.383v20.64Zm6.384-5.616V43.331h8.64v7.536q0,1.872-1.3,1.872h-7.344ZM160.535,26.1h-4.608v8.064h6.72v-2.64h29.28v2.64h6.72V26.1h-4.224l1.968-5.808h-7.68L186.743,26.1h-5.232l-1.584-5.808h-7.536l1.584,5.808h-5.952l-1.776-5.808h-7.536Zm-1.248,14.832h26.832l-4.032,4.08h-26.16V51.2h24.528v5.28q0,0.912-1.3.912h-17.04v5.472h21.168q4.511,0,4.512-3.408V51.2h10.848V45.011h-7.488l3.36-3.168V35.075H159.287v5.856Z"/>
+</svg>
